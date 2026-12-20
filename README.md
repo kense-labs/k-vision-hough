@@ -1,6 +1,6 @@
 # k-vision-hough
 
-K1791 · 几何形状检测 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1791 · 几何形状检测 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 离散霍夫直线参数空间投票检测器（y = m*x + b），统计最多共线点数并返回最优斜率与截距。
 
@@ -11,7 +11,7 @@ K1791 · 几何形状检测 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vision_hough;`：
 
 ```sh
-k add kense-labs/k-vision-hough --version "^0.1.0"
+k add kense-labs/k-vision-hough --version "^0.1.1"
 k lock
 k audit
 ```
