@@ -1,7 +1,7 @@
 namespace vision_hough;
 
 import std;
-import .internal.core;
+import .internal.vision_hough_core;
 
 struct HoughLine {
     ok:        bool = false,
@@ -28,7 +28,7 @@ fn detect_lines(xs: const i64[:], ys: const i64[:], min_votes: i64) -> HoughLine
     var best_b: i64 = 0;
     for m in -3..4 {
         for b in -4..5 {
-            let v = core::count_line_votes(xs, ys, m, b);
+            let v = vision_hough_core::count_line_votes(xs, ys, m, b);
             if v > best_v {
                 best_v = v;
                 best_m = m;

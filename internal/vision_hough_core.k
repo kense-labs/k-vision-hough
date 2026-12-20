@@ -1,4 +1,4 @@
-namespace core;
+namespace vision_hough_core;
 
 import std;
 
