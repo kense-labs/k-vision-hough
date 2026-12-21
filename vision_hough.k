@@ -12,13 +12,13 @@ struct HoughLine {
     votes:     i64  = 0,
 }
 
-fn hough_diagnostic(rc: i64) -> const u8[:] {
+inline fn hough_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "need at least 2 points and min_votes >= 2";
 }
 
 // Searches discrete integer slope in [-3, 3] and intercept in [-4, 4]
-fn detect_lines(xs: const i64[:], ys: const i64[:], min_votes: i64) -> HoughLine {
+inline fn detect_lines(xs: const i64[:], ys: const i64[:], min_votes: i64) -> HoughLine {
     let n = xs.len;
     if n < 2 || ys.len != n || min_votes < 2 {
         return HoughLine { ok: false, rc: 1, .. };
